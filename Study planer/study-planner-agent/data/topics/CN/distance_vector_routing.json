@@ -1,0 +1,17 @@
+{
+  "subject": "CN",
+  "topic": "Distance Vector Routing",
+  "collected_at": "2026-04-27T10:02:22.673591",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Distance-vector_routing_protocol"
+  ],
+  "summary": "A distance-vector routing protocol in data networks determines the best route for data packets based on distance. Distance-vector routing protocols measure the distance by the number of routers a packet has to pass; one router counts as one hop. Some distance-vector protocols also take into account network latency and other factors that influence traffic on a given route. To determine the best route across a network, routers using a distance-vector protocol exchange information with one another, usually routing tables plus hop counts for destination networks and possibly other traffic information. Distance-vector routing protocols also require that a router inform its neighbours of network topology changes periodically.",
+  "key_concepts": [
+    "All articles lacking in-text citations",
+    "All articles that are too technical",
+    "Routing algorithms",
+    "Routing protocols",
+    "Short description matches Wikidata"
+  ],
+  "notes": ""
+}

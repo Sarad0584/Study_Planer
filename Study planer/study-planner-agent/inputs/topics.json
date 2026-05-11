@@ -1,0 +1,29 @@
+{
+  "date": "2026-04-24",
+  "topics": [
+    {
+      "subject": "CN",
+      "topic": "Distance Vector Routing",
+      "priority": "high",
+      "notes": "Focus on Bellman-Ford algorithm and count-to-infinity problem"
+    },
+    {
+      "subject": "Subject Software Engineering",
+      "topic": "Class Diagram",
+      "priority": "high",
+      "notes": ""
+    },
+    {
+      "subject": "Subject Software Engineering",
+      "topic": "Software requirement specifications",
+      "priority": "high",
+      "notes": ""
+    },
+    {
+      "subject": "software Engeenering",
+      "topic": "sequenttial diagram",
+      "priority": "high",
+      "notes": ""
+    }
+  ]
+}

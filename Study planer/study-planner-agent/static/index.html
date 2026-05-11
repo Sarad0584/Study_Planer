@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    
+    <div class="container">
+        <header class="glass-header">
+            <div class="header-content">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                    </svg>
+                    <h1>Study Planner Agent</h1>
+                </div>
+                <button id="runAgentBtn" class="primary-btn">
+                    <span class="btn-text">Generate Reports</span>
+                    <div class="loader hidden"></div>
+                </button>
+            </div>
+        </header>
+
+        <main class="dashboard-grid">
+            <section class="card glass-card">
+                <div class="card-header">
+                    <h2>📚 Today's Topics</h2>
+                    <span class="badge" id="topicCount">0</span>
+                </div>
+                <div class="card-body" id="topicsContainer">
+                    <div class="loading-state">Loading topics...</div>
+                </div>
+                
+                <div class="add-topic-container">
+                    <button id="showAddTopicBtn" class="secondary-btn w-full mt-4">+ Add New Topic</button>
+                    <form id="addTopicForm" class="hidden mt-4">
+                        <div class="form-group">
+                            <input type="text" id="subjectInput" placeholder="Subject (e.g. CN)" required class="glass-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="topicInput" placeholder="Topic Name" required class="glass-input">
+                        </div>
+                        <div class="form-group">
+                            <select id="priorityInput" class="glass-input">
+                                <option value="normal" style="color: black;">Normal Priority</option>
+                                <option value="high" style="color: black;">High Priority</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="notesInput" placeholder="Notes (optional)" class="glass-input">
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="primary-btn w-full">Save Topic</button>
+                            <button type="button" id="cancelTopicBtn" class="text-btn w-full mt-2">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <section class="card glass-card">
+                <div class="card-header">
+                    <h2>⚠️ Deadlines & Assignments</h2>
+                    <span class="badge warning" id="deadlineCount">0</span>
+                </div>
+                <div class="card-body" id="assignmentsContainer">
+                    <div class="loading-state">Loading assignments...</div>
+                </div>
+            </section>
+
+            <section class="card glass-card full-width">
+                <div class="card-header">
+                    <h2>📄 Generated Materials</h2>
+                </div>
+                <div class="card-body" id="materialsContainer">
+                    <p class="empty-state">No materials generated yet. Click "Generate Reports" to research and compile your topics.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "subject": "Subject Software Engineering",
+  "topic": "Class Diagram",
+  "collected_at": "2026-04-27T10:02:33.113272",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Class_diagram"
+  ],
+  "summary": "In software engineering,\na class diagram\nin the Unified Modeling Language (UML) is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.\nThe class diagram is the main building block of object-oriented modeling. It is used for general conceptual modeling of the structure of the application, and for detailed modeling, translating the models into programming code. Class diagrams can also be used for data modeling. The classes in a class diagram represent both the main elements, interactions in the application, and the classes to be programmed.",
+  "key_concepts": [
+    "All articles needing additional references",
+    "CS1 maint: work parameter with ISBN",
+    "Commons link from Wikidata",
+    "Short description is different from Wikidata",
+    "Unified Modeling Language diagrams"
+  ],
+  "notes": ""
+}

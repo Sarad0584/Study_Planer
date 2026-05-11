@@ -1,0 +1,16 @@
+{
+  "api_keys": {
+    "search_api": "",
+    "openai_api": ""
+  },
+  "preferences": {
+    "default_study_hours_per_day": 4,
+    "pdf_format": "A4",
+    "notification_method": "console"
+  },
+  "schedule": {
+    "week_start_day": "Monday",
+    "study_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "break_day": "Sunday"
+  }
+}

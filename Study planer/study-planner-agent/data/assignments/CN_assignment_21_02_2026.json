@@ -1,0 +1,12 @@
+{
+  "subject": "CN",
+  "title": "Computer Networks Assignment",
+  "assigned_date": "2026-02-14",
+  "deadline": "2026-02-21",
+  "status": "pending",
+  "topics_covered": [
+    "Distance Vector Routing",
+    "Link State Routing"
+  ],
+  "notes": ""
+}

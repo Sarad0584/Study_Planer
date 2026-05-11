@@ -1,0 +1,16 @@
+{
+  "subject": "Subject Software Engineering",
+  "topic": "Software requirement specifications",
+  "collected_at": "2026-04-27T10:02:47.042130",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Software_requirements_specification"
+  ],
+  "summary": "A software requirements specification (SRS) is a description of a software system to be  developed. It is modeled after the business requirements specification (CONOPS). The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.\nSoftware requirements specifications establish the basis for an agreement between customers and contractors or suppliers on how the software product should function (in a market-driven project, these roles may be played by the marketing and development divisions). Software requirements specification is a rigorous assessment of requirements before the more specific system design stages, and its goal is to reduce later redesign.",
+  "key_concepts": [
+    "IEEE standards",
+    "Short description is different from Wikidata",
+    "Software documentation",
+    "Software requirements"
+  ],
+  "notes": ""
+}
